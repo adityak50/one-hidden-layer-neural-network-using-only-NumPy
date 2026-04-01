@@ -1,0 +1,37 @@
+{
+  "learning_rates_tested": [
+    0.1,
+    1.0
+  ],
+  "hidden_sizes_tested": [
+    64,
+    128,
+    256
+  ],
+  "results": {
+    "64": {
+      "train_loss": 0.1495,
+      "train_acc": 0.948,
+      "test_acc": 0.9472,
+      "peak_memory_mb": 1518.0
+    },
+    "128": {
+      "train_loss": 0.1683,
+      "train_acc": 0.9403,
+      "test_acc": 0.9385,
+      "peak_memory_mb": 1666.2
+    },
+    "256": {
+      "train_loss": 0.1926,
+      "train_acc": 0.9296,
+      "test_acc": 0.9292,
+      "peak_memory_mb": 1756.7
+    }
+  },
+  "gradient_check": {
+    "W1_100_30": 3.307751196969348e-10,
+    "W1_500_50": 5.215173984665904e-10,
+    "W2_30_0": 5.5221449808684486e-11,
+    "b1_10": 7.356171294391027e-10
+  }
+}
